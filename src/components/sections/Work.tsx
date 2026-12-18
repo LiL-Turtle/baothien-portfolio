@@ -1,8 +1,7 @@
-import { companies } from '../data/content'
-import type { CompanyGroup } from '../types'
-import { SectionHeader } from './SectionHeader'
-import { ProjectCard } from './ProjectCard'
-import { CompanyBadge } from './CompanyBadge'
+import type { CompanyGroup } from '@/types'
+import { SectionHeader, Reveal } from '@/components/ui'
+import { ProjectCard, CompanyBadge } from '@/components/work'
+import { useContent } from '@/i18n'
 
 function GroupHeader({ company }: { company: CompanyGroup }) {
   return (
@@ -14,17 +13,24 @@ function GroupHeader({ company }: { company: CompanyGroup }) {
 }
 
 export function Work() {
+  const { companies, ui } = useContent()
   return (
     <section className="block" id="work">
       <div className="wrap">
-        <SectionHeader kick="01" title="Selected work" />
+        <Reveal>
+          <SectionHeader kick="01" title={ui.sections.work} />
+        </Reveal>
         <div className="work-groups">
           {companies.map((company) => (
             <div className="work-group" key={company.id}>
-              <GroupHeader company={company} />
+              <Reveal>
+                <GroupHeader company={company} />
+              </Reveal>
               <div className="projects">
-                {company.projects.map((project) => (
-                  <ProjectCard key={project.id} project={project} />
+                {company.projects.map((project, i) => (
+                  <Reveal key={project.id} delay={i * 80}>
+                    <ProjectCard project={project} />
+                  </Reveal>
                 ))}
               </div>
             </div>

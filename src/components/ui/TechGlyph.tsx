@@ -1,5 +1,5 @@
-import type { TechKey } from '../types'
-import { BrandIcon, brandColor, techName } from './icons/BrandIcon'
+import type { TechKey } from '@/types'
+import { BrandIcon, brandColor, techName } from '@/components/icons'
 
 /** A brand-logo tile that reveals the technology name in a tooltip on hover. */
 export function TechGlyph({ name }: { name: TechKey }) {

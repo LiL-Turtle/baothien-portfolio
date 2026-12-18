@@ -1,7 +1,10 @@
-import { skillGroups, languages, howIWork } from '../data/content'
-import type { SkillIcon } from '../types'
-import { SectionHeader } from './SectionHeader'
-import { skillIcons } from './icons/skillIcons'
+import type { CSSProperties } from 'react'
+import type { SkillIcon } from '@/types'
+import { SectionHeader, Reveal } from '@/components/ui'
+import { skillIcons } from '@/components/icons'
+import { useInView } from '@/hooks/useInView'
+import { handleSpotlight } from '@/lib/spotlight'
+import { useContent } from '@/i18n'
 
 function GroupIcon({ name }: { name: SkillIcon }) {
   switch (name) {
@@ -38,18 +41,19 @@ function GroupIcon({ name }: { name: SkillIcon }) {
 }
 
 export function Skills() {
+  const { skillGroups, languages, howIWork, ui } = useContent()
+  const { ref, inView } = useInView<HTMLDivElement>({ threshold: 0.12 })
+  let chipIndex = 0
   return (
     <section className="block" id="skills">
       <div className="wrap">
-        <SectionHeader
-          kick="02"
-          title="Technical skills"
-          note="Both a creator and a power-user of AI tooling"
-        />
+        <Reveal>
+          <SectionHeader kick="02" title={ui.sections.skills} note={ui.sections.skillsNote} />
+        </Reveal>
 
-        <div className="skills-grid">
+        <div className={`skills-grid${inView ? ' in' : ''}`} ref={ref}>
           {skillGroups.map((group) => (
-            <div className="skillcard" key={group.title}>
+            <div className="skillcard" key={group.title} onMouseMove={handleSpotlight}>
               <h4>
                 <GroupIcon name={group.icon} /> {group.title}
               </h4>
@@ -57,8 +61,9 @@ export function Skills() {
                 {group.items.map((item) => {
                   const meta = skillIcons[item.label]
                   const Icon = meta?.Icon
+                  const i = chipIndex++
                   return (
-                    <span className="chip" key={item.label}>
+                    <span className="chip" key={item.label} style={{ '--i': i } as CSSProperties}>
                       {Icon && <Icon style={{ color: meta.color }} aria-hidden />}
                       {item.label}
                     </span>
@@ -71,7 +76,7 @@ export function Skills() {
 
         <div className="extras">
           <div className="extra">
-            <h4>Languages</h4>
+            <h4>{ui.skills.languages}</h4>
             {languages.map((l) => (
               <div className="line" key={l.name}>
                 <span>{l.name}</span>
@@ -80,7 +85,7 @@ export function Skills() {
             ))}
           </div>
           <div className="extra">
-            <h4>How I work</h4>
+            <h4>{ui.skills.howIWork}</h4>
             <ul>
               {howIWork.map((item) => (
                 <li key={item}>{item}</li>

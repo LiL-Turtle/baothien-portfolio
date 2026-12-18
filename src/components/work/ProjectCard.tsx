@@ -1,6 +1,7 @@
-import type { Project } from '../types'
-import { renderRich } from '../lib/renderRich'
+import type { Project } from '@/types'
+import { renderRich } from '@/lib/renderRich'
 import { ProjectCover } from './ProjectCover'
+import { handleSpotlight } from '@/lib/spotlight'
 
 function FeatureBranchIcon() {
   return (
@@ -12,7 +13,7 @@ function FeatureBranchIcon() {
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
-    <article className="project">
+    <article className="project" onMouseMove={handleSpotlight}>
       <div className="p-side">
         <ProjectCover variant={project.cover} badge={project.coverBadge} tech={project.coverTech} />
         <div className="p-when">{project.period}</div>

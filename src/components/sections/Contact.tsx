@@ -1,10 +1,8 @@
-import { contactLinks, profile } from '../data/content'
-import type { ContactKind, ContactLink } from '../types'
-import { SectionHeader } from './SectionHeader'
-import { CopyButton } from './CopyButton'
-import { ExternalLinkIcon, GithubIcon, MailIcon, PhoneIcon, PinIcon } from './icons/ui'
-
-const email = contactLinks.find((c) => c.kind === 'email')?.value ?? ''
+import { EMAIL } from '@/data/content'
+import type { ContactKind, ContactLink } from '@/types'
+import { SectionHeader, Reveal, CopyButton } from '@/components/ui'
+import { ExternalLinkIcon, GithubIcon, MailIcon, PhoneIcon, PinIcon } from '@/components/icons'
+import { useContent } from '@/i18n'
 
 function ContactIcon({ kind }: { kind: ContactKind }) {
   switch (kind) {
@@ -46,29 +44,29 @@ function Row({ link }: { link: ContactLink }) {
 }
 
 export function Contact() {
+  const { contactLinks, profile, ui } = useContent()
   return (
     <section className="block" id="contact">
       <div className="wrap">
-        <SectionHeader kick="04" title="Get in touch" />
+        <Reveal>
+          <SectionHeader kick="04" title={ui.sections.contact} />
+        </Reveal>
 
-        <div className="contact-card">
+        <Reveal className="contact-card">
           <div className="contact-intro">
-            <h3 className="contact-lead">Let&rsquo;s build something great together.</h3>
-            <p className="contact-sub">
-              Looking for a full-stack engineer who can own features from database to UI? Tell me
-              about the role or project and I&rsquo;ll get back to you.
-            </p>
+            <h3 className="contact-lead">{ui.contact.lead}</h3>
+            <p className="contact-sub">{ui.contact.sub}</p>
             <div className="contact-avail">
-              <span className="pulse" /> Open to full-stack roles · Ho Chi Minh City (GMT+7)
+              <span className="pulse" /> {ui.contact.avail}
             </div>
             <div className="contact-actions">
-              <a className="btn btn-primary" href={`mailto:${email}`}>
+              <a className="btn btn-primary" href={`mailto:${EMAIL}`}>
                 <MailIcon />
-                Email me
+                {ui.contact.emailMe}
               </a>
               <a className="btn btn-ghost" href={profile.github} target="_blank" rel="noopener">
                 <GithubIcon />
-                GitHub
+                {ui.contact.github}
               </a>
             </div>
           </div>
@@ -78,7 +76,7 @@ export function Contact() {
               <Row key={c.kind} link={c} />
             ))}
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   )

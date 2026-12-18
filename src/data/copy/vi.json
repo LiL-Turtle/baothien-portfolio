@@ -1,0 +1,131 @@
+{
+  "profile": {
+    "role": "Lập trình viên Full-Stack Java",
+    "location": "Thành phố Hồ Chí Minh, Việt Nam",
+    "status": "Sẵn sàng cho vị trí kỹ sư full-stack",
+    "headline": { "pre": "Tôi xây dựng sản phẩm ", "emph": "end-to-end", "post": ", từ UI đến API." },
+    "lead": "Xin chào, tôi là **Nguyen Ngoc Bao Thien** — kỹ sư full-stack tại Cyberlogitec, phát triển phần mềm kế toán và chuỗi cung ứng trên **Java / Spring Boot** và **React / TypeScript**. Tôi thích làm chủ một tính năng từ cơ sở dữ liệu đến từng pixel cuối cùng."
+  },
+  "metricLabels": [
+    "Thay đổi đưa lên production",
+    "Sửa lỗi SQL báo cáo nhanh hơn nhờ công cụ AI của tôi",
+    "Màn hình chuẩn hóa trên component dùng chung",
+    "Sản phẩm trải ERP, HR & logistics"
+  ],
+  "company": { "tagline": "Phần mềm logistics & chuỗi cung ứng", "period": "12/2025 — Hiện tại" },
+  "projects": {
+    "caris": {
+      "role": "Kỹ sư phần mềm, Full-stack",
+      "period": "05/2026 — Hiện tại",
+      "mode": "On-site · TP. Hồ Chí Minh",
+      "coverBadge": "ERP Kế toán",
+      "description": "ERP giao nhận & logistics, được đội hơn 30 kỹ sư migrate từ stack cũ sang web hiện đại. Tôi phụ trách **module Kế toán** end-to-end trên Next.js 15 / React 19 và Spring Boot 3 / Java 21, trên backend SQL Server multi-tenant, mỗi tenant một database.",
+      "feature": {
+        "kicker": "Dự án chủ lực — công cụ do tôi tự xây",
+        "title": "Bộ giải mã dùng AI cho định dạng báo cáo bị làm rối",
+        "body": "Cả team không thể đọc được một định dạng template báo cáo độc quyền. Công cụ của tôi — nay **cả team dev đều dùng** — giải mã được nó và **giảm hơn 90% thời gian sửa lỗi SQL báo cáo**, kèm diff tự động và bằng chứng checksum cho mọi thay đổi."
+      },
+      "highlights": [
+        "Thực hiện **hơn 300 thay đổi production**, làm chủ hóa đơn A/P & A/R, Bảng cân đối, Bảng cân đối thử, Aging, Đặt cọc & Thanh toán, Bank Batch và Ghi Nợ/Có — với đa tiền tệ và báo cáo drill-down.",
+        "Chuẩn hóa **hơn 40 màn hình** về các component form, grid và phân quyền tới cấp nút dùng chung trên Kế toán, Bán hàng và Xuất–Nhập khẩu Đường biển/Hàng không.",
+        "Nâng độ tin cậy khi release bằng việc review, debug và gia cố các spec **Playwright E2E có AI hỗ trợ** đối chiếu với app thật cùng QA."
+      ]
+    },
+    "visibility": {
+      "role": "Full-stack · Migrate hệ cũ",
+      "period": "2026",
+      "mode": "Dự án · Migrate OPUS cũ",
+      "coverBadge": "Visibility chuỗi cung ứng",
+      "description": "Nền tảng visibility kho & chuỗi cung ứng. Tôi migrate các màn OPUS cũ (Struts/iBatis) sang stack hiện đại end-to-end — Tồn kho theo Vị trí/Lô, Nhập/Xuất, Aging, theo dõi PO/container và dashboard dự báo lô hàng.",
+      "highlights": [
+        "Phát triển front end trên React 19 / Ant Design / TanStack Query (Vite) và back end trên Spring Boot 3 / Java 21 / MyBatis.",
+        "**Sử dụng — và mở rộng —** bộ công cụ port có AI hỗ trợ của team để sinh DTO, mapper và REST endpoint từ SQL / VO cũ, **hoàn thành sớm hơn kế hoạch một tháng**.",
+        "Đảm bảo cô lập multi-tenant và bảo mật tới cấp nút (định tuyến DB theo tenant qua X-Tenant-Id, Spring Modulith, RBAC), phát hiện lỗi sai khác trước release bằng đối chiếu có AI hỗ trợ với OPUS cũ."
+      ]
+    },
+    "hrmx": {
+      "role": "Kỹ sư phần mềm, Full-stack",
+      "period": "12/2025 — 04/2026",
+      "mode": "Hybrid",
+      "coverBadge": "Nền tảng HR",
+      "description": "Nền tảng HR chạy production gồm nhân sự, chấm công, nghỉ phép và tính lương. Tôi xây các tính năng full-stack (UI → API) trên kiến trúc component tái sử dụng.",
+      "highlights": [
+        "Thiết kế REST API an toàn với Spring Boot 3 / Java 17 — **xác thực JWT và phân quyền theo vai trò** trên PostgreSQL và MyBatis.",
+        "Tối ưu tính lương, tính công/kỳ và các truy vấn phức tạp khối lượng lớn để xử lý nhanh và ổn định hơn.",
+        "Phát triển giao diện React / TypeScript / Ant Design / Zustand responsive, xử lý sự cố production xuyên suốt SDLC."
+      ]
+    }
+  },
+  "skillTitles": ["Backend", "Frontend", "Cơ sở dữ liệu", "Công cụ & Quy trình"],
+  "languages": [
+    { "name": "Tiếng Anh", "detail": "Trung cấp · TOEIC R&L 835/990" },
+    { "name": "Tiếng Việt", "detail": "Bản ngữ" }
+  ],
+  "howIWork": [
+    "Tư duy phân tích, ưu tiên vấn đề",
+    "Làm việc nhóm & giao tiếp rõ ràng",
+    "Chủ động, tự học"
+  ],
+  "about": [
+    "Tôi là kỹ sư phần mềm full-stack tại TP. Hồ Chí Minh. Hằng ngày tôi phát triển các tính năng kế toán và chuỗi cung ứng tại Cyberlogitec — viết service Spring Boot và mapper MyBatis cũng thạo như khi dựng giao diện React / TypeScript.",
+    "Điều tôi thích nhất là làm chủ trọn một lát cắt của tính năng: mô hình hóa dữ liệu, thiết kế API và chăm chút giao diện. Tôi bị cuốn vào những phần khó, ít hào nhoáng — migrate hệ cũ, logic kế toán đa tiền tệ, bảo mật multi-tenant — và vào việc xây công cụ giúp cả team nhanh hơn, như bộ giải mã định dạng báo cáo mà cả team dev đang dùng.",
+    "Tôi hướng tới trở thành **kỹ sư full-stack senior** biết nâng tốc độ bàn giao và chất lượng code của cả team."
+  ],
+  "education": {
+    "degree": "Cử nhân Công nghệ Thông tin",
+    "years": "2022 — 2026 · TP. Hồ Chí Minh"
+  },
+  "contact": {
+    "labels": { "email": "Email", "phone": "Điện thoại", "github": "GitHub", "location": "Địa điểm" },
+    "locationValue": "Thành phố Hồ Chí Minh, Việt Nam"
+  },
+  "ui": {
+    "nav": { "work": "Dự án", "skills": "Kỹ năng", "about": "Giới thiệu", "contact": "Liên hệ", "search": "Tìm kiếm" },
+    "hero": {
+      "viewWork": "Xem dự án tiêu biểu",
+      "downloadCV": "Tải CV",
+      "github": "GitHub",
+      "badge": "Đã xây một công cụ dev AI",
+      "coreStack": "Stack chính"
+    },
+    "sections": {
+      "work": "Dự án tiêu biểu",
+      "skills": "Kỹ năng chuyên môn",
+      "skillsNote": "Vừa tạo ra, vừa dùng thành thạo công cụ AI",
+      "about": "Giới thiệu",
+      "contact": "Liên hệ"
+    },
+    "skills": { "languages": "Ngôn ngữ", "howIWork": "Cách tôi làm việc" },
+    "about": { "education": "Học vấn" },
+    "contact": {
+      "lead": "Cùng nhau tạo nên điều tuyệt vời.",
+      "sub": "Bạn đang tìm một kỹ sư full-stack có thể làm chủ tính năng từ cơ sở dữ liệu đến UI? Hãy kể về vị trí hoặc dự án, tôi sẽ phản hồi sớm.",
+      "avail": "Sẵn sàng cho vị trí full-stack · TP. Hồ Chí Minh (GMT+7)",
+      "emailMe": "Gửi email",
+      "github": "GitHub",
+      "copy": "Sao chép",
+      "copied": "Đã chép"
+    },
+    "footer": { "toTop": "lên đầu trang ↑" },
+    "metricsAria": "Điểm nổi bật",
+    "cmdk": {
+      "placeholder": "Nhảy tới một mục hoặc thao tác…",
+      "navigate": "Điều hướng",
+      "actions": "Thao tác",
+      "work": "Dự án tiêu biểu",
+      "skills": "Kỹ năng chuyên môn",
+      "about": "Giới thiệu",
+      "contact": "Liên hệ",
+      "top": "Lên đầu trang",
+      "downloadCV": "Tải CV",
+      "openGithub": "Mở GitHub",
+      "emailMe": "Gửi email",
+      "toggleTheme": "Đổi giao diện",
+      "navHint": "di chuyển",
+      "selectHint": "chọn",
+      "closeHint": "đóng",
+      "empty": "Không có kết quả"
+    },
+    "lang": "Ngôn ngữ"
+  }
+}

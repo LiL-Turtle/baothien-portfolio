@@ -1,5 +1,5 @@
-import type { CoverVariant, TechKey } from '../types'
-import { TechGlyph } from './TechGlyph'
+import type { CoverVariant, TechKey } from '@/types'
+import { TechGlyph } from '@/components/ui'
 
 const monogram: Record<CoverVariant, string> = { caris: 'C', vis: 'V', hrm: 'H' }
 

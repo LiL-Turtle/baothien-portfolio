@@ -1,14 +1,17 @@
-import { about, education } from '../data/content'
-import { renderRich } from '../lib/renderRich'
-import { SectionHeader } from './SectionHeader'
-import { EducationIcon } from './icons/ui'
+import { renderRich } from '@/lib/renderRich'
+import { SectionHeader, Reveal } from '@/components/ui'
+import { EducationIcon } from '@/components/icons'
+import { useContent } from '@/i18n'
 
 export function About() {
+  const { about, education, ui } = useContent()
   return (
     <section className="block" id="about">
       <div className="wrap">
-        <SectionHeader kick="03" title="About" />
-        <div className="about-grid">
+        <Reveal>
+          <SectionHeader kick="03" title={ui.sections.about} />
+        </Reveal>
+        <Reveal className="about-grid">
           <div className="about-body">
             {about.map((para, i) => (
               <p key={i} className={i === 0 ? undefined : 'sub'}>
@@ -18,7 +21,7 @@ export function About() {
           </div>
           <aside className="edu-card">
             <div className="k">
-              <EducationIcon /> Education
+              <EducationIcon /> {ui.about.education}
             </div>
             <div className="school">{education.school}</div>
             <div className="deg">{education.degree}</div>
@@ -28,7 +31,7 @@ export function About() {
               <b>{education.gpa}</b>
             </div>
           </aside>
-        </div>
+        </Reveal>
       </div>
     </section>
   )

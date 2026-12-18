@@ -1,9 +1,10 @@
-import { profile } from '../data/content'
-import { renderRich } from '../lib/renderRich'
+import { renderRich } from '@/lib/renderRich'
 import { ProfileCard } from './ProfileCard'
-import { ArrowRightIcon, DownloadIcon, GithubIcon } from './icons/ui'
+import { ArrowRightIcon, DownloadIcon, GithubIcon } from '@/components/icons'
+import { useContent } from '@/i18n'
 
 export function Hero() {
+  const { profile, ui } = useContent()
   const { pre, emph, post } = profile.headline
   return (
     <header className="hero">
@@ -21,7 +22,7 @@ export function Hero() {
           </span>
           <div className="cta-row">
             <a className="btn btn-primary" href="#work">
-              View selected work
+              {ui.hero.viewWork}
               <ArrowRightIcon />
             </a>
             {profile.cvFile && (
@@ -31,12 +32,12 @@ export function Hero() {
                 download
               >
                 <DownloadIcon />
-                Download CV
+                {ui.hero.downloadCV}
               </a>
             )}
             <a className="btn btn-ghost" href={profile.github} target="_blank" rel="noopener">
               <GithubIcon />
-              GitHub
+              {ui.hero.github}
             </a>
           </div>
         </div>

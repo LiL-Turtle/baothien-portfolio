@@ -1,0 +1,131 @@
+{
+  "profile": {
+    "role": "풀스택 자바 개발자",
+    "location": "베트남 호찌민시",
+    "status": "풀스택 엔지니어 포지션을 찾고 있습니다",
+    "headline": { "pre": "제품을 ", "emph": "end-to-end", "post": "로 개발합니다 — UI부터 API까지." },
+    "lead": "안녕하세요, **Nguyen Ngoc Bao Thien**입니다 — Cyberlogitec에서 **Java / Spring Boot**와 **React / TypeScript**로 회계·공급망 소프트웨어를 만드는 풀스택 엔지니어입니다. 데이터베이스부터 마지막 픽셀까지 기능 하나를 온전히 책임지는 것을 좋아합니다."
+  },
+  "metricLabels": [
+    "프로덕션에 반영한 변경",
+    "AI 도구로 리포트 결함 수정 가속",
+    "공용 컴포넌트로 표준화한 화면",
+    "ERP·HR·물류 전반의 제품"
+  ],
+  "company": { "tagline": "물류 & 공급망 소프트웨어", "period": "2025.12 — 현재" },
+  "projects": {
+    "caris": {
+      "role": "소프트웨어 엔지니어, 풀스택",
+      "period": "2026.05 — 현재",
+      "mode": "온사이트 · 호찌민시",
+      "coverBadge": "회계 ERP",
+      "description": "포워딩·물류 ERP로, 30명 이상의 엔지니어 팀이 레거시 스택에서 최신 웹으로 마이그레이션했습니다. 저는 멀티테넌트(테넌트별 DB) SQL Server 백엔드 위에서 Next.js 15 / React 19와 Spring Boot 3 / Java 21로 **회계 모듈**을 end-to-end로 담당합니다.",
+      "feature": {
+        "kicker": "대표 성과 — 직접 만든 도구",
+        "title": "난독화된 리포트 포맷을 위한 AI 기반 디코더",
+        "body": "팀은 독자적인 리포트 템플릿 포맷을 들여다볼 수 없었습니다. **개발팀 전체가** 사용하는 제 도구가 이를 디코딩하고, 모든 변경에 대한 자동 diff·체크섬 증빙과 함께 **리포트 SQL 결함 수정을 90% 이상 단축**했습니다."
+      },
+      "highlights": [
+        "**300건 이상의 프로덕션 변경**을 수행하며 A/P·A/R 인보이스, 재무상태표, 시산표, Aging, 입금·결제, Bank Batch, 차변/대변을 담당 — 다중 통화와 드릴다운 리포트 포함.",
+        "회계·영업·해상/항공 수출입 전반에서 **40개 이상의 화면**을 공용 폼·그리드·버튼 단위 권한 컴포넌트로 표준화했습니다.",
+        "QA와 함께 실제 앱 대비 **AI 보조 Playwright E2E** 스펙을 리뷰·디버그·보강하여 릴리스 신뢰도를 높였습니다."
+      ]
+    },
+    "visibility": {
+      "role": "풀스택 · 레거시 마이그레이션",
+      "period": "2026",
+      "mode": "프로젝트 · 레거시 OPUS 마이그레이션",
+      "coverBadge": "공급망 가시성",
+      "description": "창고·공급망 가시성 플랫폼. 레거시 OPUS(Struts/iBatis) 화면을 최신 스택으로 end-to-end 마이그레이션했습니다 — 위치/로트별 재고, 입고/출고, Aging, PO/컨테이너 추적, 출하 예측 대시보드.",
+      "highlights": [
+        "프런트엔드는 React 19 / Ant Design / TanStack Query(Vite), 백엔드는 Spring Boot 3 / Java 21 / MyBatis로 구축했습니다.",
+        "팀의 AI 보조 포팅 도구를 **활용하고 — 또 확장하여 —** 레거시 SQL / VO에서 DTO·매퍼·REST 엔드포인트를 생성, **계획보다 한 달 앞당겨 납품**했습니다.",
+        "멀티테넌트 격리와 버튼 단위 보안(X-Tenant-Id 기반 테넌트별 DB 라우팅, Spring Modulith, RBAC)을 적용하고, 레거시 OPUS와 AI 보조 비교로 릴리스 전 동작 차이 결함을 잡았습니다."
+      ]
+    },
+    "hrmx": {
+      "role": "소프트웨어 엔지니어, 풀스택",
+      "period": "2025.12 — 2026.04",
+      "mode": "하이브리드",
+      "coverBadge": "HR 플랫폼",
+      "description": "직원·근태·휴가·급여를 아우르는 프로덕션 HR 플랫폼. 재사용 가능한 컴포넌트 아키텍처 위에서 풀스택 기능(UI → API)을 개발했습니다.",
+      "highlights": [
+        "Spring Boot 3 / Java 17로 안전한 RESTful API 설계 — PostgreSQL·MyBatis 기반 **JWT 인증과 역할 기반 접근 제어**.",
+        "급여·근태/기간 계산과 대용량 복잡 쿼리를 최적화하여 더 빠르고 안정적인 처리를 구현했습니다.",
+        "반응형 React / TypeScript / Ant Design / Zustand UI를 개발하고 SDLC 전반의 프로덕션 이슈를 해결했습니다."
+      ]
+    }
+  },
+  "skillTitles": ["백엔드", "프런트엔드", "데이터베이스", "도구 & 프랙티스"],
+  "languages": [
+    { "name": "영어", "detail": "중급 · TOEIC R&L 835/990" },
+    { "name": "베트남어", "detail": "원어민" }
+  ],
+  "howIWork": [
+    "분석적이고 문제 중심으로 사고",
+    "팀워크와 명확한 커뮤니케이션",
+    "능동적이고 자기주도적인 학습"
+  ],
+  "about": [
+    "저는 호찌민시를 기반으로 하는 풀스택 소프트웨어 엔지니어입니다. 매일 Cyberlogitec에서 회계·공급망 기능을 개발하며, Spring Boot 서비스와 MyBatis 매퍼를 작성하는 일도 React / TypeScript 인터페이스를 만드는 일만큼 익숙합니다.",
+    "제가 가장 즐기는 것은 기능의 한 조각을 처음부터 끝까지 책임지는 일입니다 — 데이터 모델링, API 설계, 그리고 UI를 제대로 다듬는 것. 레거시 마이그레이션, 다중 통화 회계 로직, 멀티테넌트 보안처럼 어렵고 눈에 띄지 않는 부분과, 개발팀 전체가 쓰는 리포트 포맷 디코더처럼 팀 전체를 더 빠르게 만드는 도구를 만드는 데 끌립니다.",
+    "팀의 납품 속도와 코드 품질을 끌어올리는 **시니어 풀스택 엔지니어**로 성장하는 것을 목표로 합니다."
+  ],
+  "education": {
+    "degree": "정보기술 학사",
+    "years": "2022 — 2026 · 호찌민시"
+  },
+  "contact": {
+    "labels": { "email": "이메일", "phone": "전화", "github": "GitHub", "location": "위치" },
+    "locationValue": "베트남 호찌민시"
+  },
+  "ui": {
+    "nav": { "work": "프로젝트", "skills": "스킬", "about": "소개", "contact": "연락처", "search": "검색" },
+    "hero": {
+      "viewWork": "주요 프로젝트 보기",
+      "downloadCV": "CV 다운로드",
+      "github": "GitHub",
+      "badge": "AI 개발 도구 제작",
+      "coreStack": "핵심 스택"
+    },
+    "sections": {
+      "work": "주요 프로젝트",
+      "skills": "기술 스택",
+      "skillsNote": "AI 도구의 제작자이자 능숙한 활용자",
+      "about": "소개",
+      "contact": "연락하기"
+    },
+    "skills": { "languages": "언어", "howIWork": "일하는 방식" },
+    "about": { "education": "학력" },
+    "contact": {
+      "lead": "함께 멋진 것을 만들어요.",
+      "sub": "데이터베이스부터 UI까지 기능을 책임질 풀스택 엔지니어를 찾고 계신가요? 포지션이나 프로젝트를 알려주시면 곧 답장드리겠습니다.",
+      "avail": "풀스택 포지션 지원 가능 · 호찌민시 (GMT+7)",
+      "emailMe": "이메일 보내기",
+      "github": "GitHub",
+      "copy": "복사",
+      "copied": "복사됨"
+    },
+    "footer": { "toTop": "맨 위로 ↑" },
+    "metricsAria": "주요 성과",
+    "cmdk": {
+      "placeholder": "섹션이나 작업으로 이동…",
+      "navigate": "이동",
+      "actions": "작업",
+      "work": "주요 프로젝트",
+      "skills": "기술 스택",
+      "about": "소개",
+      "contact": "연락하기",
+      "top": "맨 위로",
+      "downloadCV": "CV 다운로드",
+      "openGithub": "GitHub 열기",
+      "emailMe": "이메일 보내기",
+      "toggleTheme": "테마 전환",
+      "navHint": "이동",
+      "selectHint": "선택",
+      "closeHint": "닫기",
+      "empty": "결과 없음"
+    },
+    "lang": "언어"
+  }
+}

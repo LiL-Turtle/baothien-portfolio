@@ -1,0 +1,131 @@
+{
+  "profile": {
+    "role": "Full-Stack Java Developer",
+    "location": "Ho Chi Minh City, Vietnam",
+    "status": "Open to full-stack engineering roles",
+    "headline": { "pre": "I build products ", "emph": "end-to-end", "post": ", from UI to API." },
+    "lead": "Hi, I'm **Nguyen Ngoc Bao Thien** — a full-stack engineer at Cyberlogitec shipping accounting and supply-chain software on **Java / Spring Boot** and **React / TypeScript**. I like owning a feature from the database to the last pixel."
+  },
+  "metricLabels": [
+    "Production changes shipped",
+    "Faster report-defect fixes via my AI tool",
+    "Screens standardized on shared components",
+    "Products across ERP, HR & logistics"
+  ],
+  "company": { "tagline": "Logistics & supply-chain software", "period": "Dec 2025 — Present" },
+  "projects": {
+    "caris": {
+      "role": "Software Engineer, Full-stack",
+      "period": "May 2026 — Present",
+      "mode": "On-site · Ho Chi Minh City",
+      "coverBadge": "Accounting ERP",
+      "description": "Freight-forwarding & logistics ERP, migrated from a legacy stack to modern web by a 30+ engineer team. I own the **Accounting module** end-to-end on Next.js 15 / React 19 and Spring Boot 3 / Java 21, over a multi-tenant, per-tenant-database SQL Server backend.",
+      "feature": {
+        "kicker": "Flagship — a tool I built",
+        "title": "AI-powered decoder for an obfuscated report format",
+        "body": "The team couldn't inspect a proprietary report-template format. My tool — now used across the **entire dev team** — decodes it and **cut report-SQL defect fixes by over 90%**, with automated diff and checksum proof of every change."
+      },
+      "highlights": [
+        "Delivered **300+ production changes**, owning A/P & A/R invoicing, Balance Sheet, Trial Balance, Aging, Deposit & Payment, Bank Batch and Debit/Credit — with multi-currency and drill-down reporting.",
+        "Standardized **40+ screens** onto shared form, grid and button-level authorization components across Accounting, Sales and Air/Ocean Import–Export.",
+        "Raised release confidence by reviewing, debugging and hardening **AI-assisted Playwright E2E** specs against the live app with QA."
+      ]
+    },
+    "visibility": {
+      "role": "Full-stack · Legacy migration",
+      "period": "2026",
+      "mode": "Project · Legacy OPUS migration",
+      "coverBadge": "Supply-chain visibility",
+      "description": "Warehouse and supply-chain visibility platform. I migrated legacy OPUS (Struts/iBatis) screens to a modern stack end-to-end — Inventory by Location/Lot, Inbound/Outbound, Aging, PO/container tracking and shipment-forecast dashboards.",
+      "highlights": [
+        "Shipped the front end on React 19 / Ant Design / TanStack Query (Vite) and the back end on Spring Boot 3 / Java 21 / MyBatis.",
+        "**Used — and extended —** the team’s AI-assisted porting tooling to scaffold DTOs, mappers and REST endpoints from legacy SQL / VOs, **delivering a month ahead of plan**.",
+        "Enforced multi-tenant isolation and button-level security (per-tenant DB routing via X-Tenant-Id, Spring Modulith, RBAC), catching parity defects pre-release via AI-assisted comparison against legacy OPUS."
+      ]
+    },
+    "hrmx": {
+      "role": "Software Engineer, Full-stack",
+      "period": "Dec 2025 — Apr 2026",
+      "mode": "Hybrid",
+      "coverBadge": "HR platform",
+      "description": "Production HR platform spanning employee, attendance, leave and payroll operations. I built full-stack features (UI → API) on a reusable component architecture.",
+      "highlights": [
+        "Designed secure RESTful APIs with Spring Boot 3 / Java 17 — **JWT authentication and role-based access** over PostgreSQL and MyBatis.",
+        "Optimized payroll and attendance/period calculations and complex high-volume queries for faster, more reliable processing.",
+        "Delivered responsive React / TypeScript / Ant Design / Zustand UIs, troubleshooting production issues across the SDLC."
+      ]
+    }
+  },
+  "skillTitles": ["Backend", "Frontend", "Database", "Tools & Practices"],
+  "languages": [
+    { "name": "English", "detail": "Intermediate · TOEIC R&L 835/990" },
+    { "name": "Vietnamese", "detail": "Native" }
+  ],
+  "howIWork": [
+    "Analytical, problem-first thinker",
+    "Team player & clear communicator",
+    "Proactive, self-driven learner"
+  ],
+  "about": [
+    "I’m a full-stack software engineer based in Ho Chi Minh City. Day to day I ship accounting and supply-chain features at Cyberlogitec — equally at home writing Spring Boot services and MyBatis mappers as I am building React / TypeScript interfaces.",
+    "What I enjoy most is owning the whole slice of a feature: modelling the data, designing the API, and getting the UI right. I’m drawn to the hard, unglamorous parts — legacy migrations, multi-currency accounting logic, multi-tenant security — and to building tooling that makes the whole team faster, like the report-format decoder now used across our dev team.",
+    "I aim to grow into a **senior full-stack engineer** who raises a team’s delivery speed and code quality."
+  ],
+  "education": {
+    "degree": "Bachelor of Information Technology",
+    "years": "2022 — 2026 · Ho Chi Minh City"
+  },
+  "contact": {
+    "labels": { "email": "Email", "phone": "Phone", "github": "GitHub", "location": "Location" },
+    "locationValue": "Ho Chi Minh City, Vietnam"
+  },
+  "ui": {
+    "nav": { "work": "Work", "skills": "Skills", "about": "About", "contact": "Contact", "search": "Search" },
+    "hero": {
+      "viewWork": "View selected work",
+      "downloadCV": "Download CV",
+      "github": "GitHub",
+      "badge": "Built an AI dev tool",
+      "coreStack": "Core stack"
+    },
+    "sections": {
+      "work": "Selected work",
+      "skills": "Technical skills",
+      "skillsNote": "Both a creator and a power-user of AI tooling",
+      "about": "About",
+      "contact": "Get in touch"
+    },
+    "skills": { "languages": "Languages", "howIWork": "How I work" },
+    "about": { "education": "Education" },
+    "contact": {
+      "lead": "Let’s build something great together.",
+      "sub": "Looking for a full-stack engineer who can own features from database to UI? Tell me about the role or project and I’ll get back to you.",
+      "avail": "Open to full-stack roles · Ho Chi Minh City (GMT+7)",
+      "emailMe": "Email me",
+      "github": "GitHub",
+      "copy": "Copy",
+      "copied": "Copied"
+    },
+    "footer": { "toTop": "back to top ↑" },
+    "metricsAria": "Highlights",
+    "cmdk": {
+      "placeholder": "Jump to a section or action…",
+      "navigate": "Navigate",
+      "actions": "Actions",
+      "work": "Selected work",
+      "skills": "Technical skills",
+      "about": "About",
+      "contact": "Get in touch",
+      "top": "Back to top",
+      "downloadCV": "Download CV",
+      "openGithub": "Open GitHub",
+      "emailMe": "Email me",
+      "toggleTheme": "Toggle theme",
+      "navHint": "navigate",
+      "selectHint": "select",
+      "closeHint": "close",
+      "empty": "No matches"
+    },
+    "lang": "Language"
+  }
+}

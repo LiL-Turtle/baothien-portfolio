@@ -1,16 +1,16 @@
-import { profile } from '../data/content'
-import { TechGlyph } from './TechGlyph'
-import { FramedImage } from './FramedImage'
-import { PinIcon, StarIcon } from './icons/ui'
+import { TechGlyph, FramedImage } from '@/components/ui'
+import { PinIcon, StarIcon } from '@/components/icons'
+import { useContent } from '@/i18n'
 
 export function ProfileCard() {
+  const { profile, ui } = useContent()
   return (
     <div className="hero-visual">
       <div className="hv-dots" />
       <div className="hv-glow" />
       <div className="hv-card">
         <div className="hv-badge">
-          <StarIcon /> Built an AI dev tool
+          <StarIcon /> {ui.hero.badge}
         </div>
         <div className="hv-avatar">
           <FramedImage
@@ -26,7 +26,7 @@ export function ProfileCard() {
           <PinIcon /> {profile.location}
         </div>
         <div className="hv-rule" />
-        <div className="hv-stacklbl">Core stack</div>
+        <div className="hv-stacklbl">{ui.hero.coreStack}</div>
         <div className="hv-stack">
           {profile.coreStack.map((t) => (
             <TechGlyph key={t} name={t} />

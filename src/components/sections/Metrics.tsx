@@ -1,5 +1,32 @@
-import { metrics } from '../data/content'
-import type { MetricIcon } from '../types'
+import { useEffect, useState } from 'react'
+import type { MetricIcon } from '@/types'
+import { useInView } from '@/hooks/useInView'
+import { useContent } from '@/i18n'
+
+/** Animates 0 → value once the number scrolls into view (instant if reduced-motion). */
+function CountUp({ value, duration = 1100 }: { value: number; duration?: number }) {
+  const { ref, inView } = useInView<HTMLSpanElement>({ threshold: 0.4 })
+  const [n, setN] = useState(0)
+
+  useEffect(() => {
+    if (!inView) return
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setN(value)
+      return
+    }
+    let raf = 0
+    const t0 = performance.now()
+    const tick = (t: number) => {
+      const p = Math.min(1, (t - t0) / duration)
+      setN(Math.round((1 - Math.pow(1 - p, 3)) * value)) // easeOutCubic
+      if (p < 1) raf = requestAnimationFrame(tick)
+    }
+    raf = requestAnimationFrame(tick)
+    return () => cancelAnimationFrame(raf)
+  }, [inView, value, duration])
+
+  return <span ref={ref}>{n}</span>
+}
 
 function Icon({ name }: { name: MetricIcon }) {
   switch (name) {
@@ -38,18 +65,20 @@ function Icon({ name }: { name: MetricIcon }) {
 }
 
 export function Metrics() {
+  const { metrics, ui } = useContent()
+  const { ref, inView } = useInView<HTMLDivElement>()
   return (
-    <section className="metrics" aria-label="Highlights">
+    <section className="metrics" aria-label={ui.metricsAria}>
       <div className="wrap">
-        <div className="grid">
+        <div className={`grid reveal${inView ? ' in' : ''}`} ref={ref}>
           {metrics.map((m) => (
             <div className="metric" key={m.label}>
               <div className="mi">
                 <Icon name={m.icon} />
               </div>
               <div className="num">
-                {m.value}
-                {m.suffix && <span>{m.suffix}</span>}
+                <CountUp value={parseInt(m.value, 10)} />
+                {m.suffix && <span className="suffix">{m.suffix}</span>}
               </div>
               <div className="lbl">{m.label}</div>
             </div>

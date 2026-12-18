@@ -1,5 +1,5 @@
-import type { Company } from '../types'
-import { FramedImage } from './FramedImage'
+import type { Company } from '@/types'
+import { FramedImage } from '@/components/ui'
 
 /**
  * Prominent company chip: logo tile + emphasised name + tagline. Uses a real
