@@ -1,0 +1,82 @@
+/* ============================================================
+   Design tokens — the single source of truth for colour & type.
+   Light values live on :root; the two dark blocks only redefine
+   them, so the manual theme toggle wins in both directions.
+   ============================================================ */
+:root {
+  --bg: #fbfbfd;
+  --surface: #ffffff;
+  --surface-2: #f4f6fa;
+  --fg: #192231;
+  --muted: #5a6678;
+  --faint: #8b96a7;
+  --line: #e7eaf1;
+  --line-2: #d6dce6;
+  --accent: #2b5fd0;
+  --accent-soft: #eef2fc;
+  --good: #2e9e6b;
+
+  /* brand hues for logos / project covers */
+  --react: #2aa9c9;
+  --ts: #2f74c0;
+  --spring: #5aa52c;
+  --java: #d9772a;
+  --next: #111820;
+  --cv-caris: #2b6fe0;
+  --cv-vis: #0c9d93;
+  --cv-hrm: #6a5cf0;
+
+  --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+
+  --maxw: 1080px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d1118;
+    --surface: #141b24;
+    --surface-2: #1a222d;
+    --fg: #e9edf4;
+    --muted: #9ba7b6;
+    --faint: #66717f;
+    --line: #212a36;
+    --line-2: #2f3a48;
+    --accent: #7ea7ff;
+    --accent-soft: #16202f;
+    --good: #4fc088;
+    --react: #61dafb;
+    --ts: #4a8fe0;
+    --spring: #7fd13b;
+    --java: #f0a04a;
+    --next: #f3f5f8;
+    --cv-caris: #5b94ff;
+    --cv-vis: #28c0b5;
+    --cv-hrm: #9488ff;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0d1118;
+  --surface: #141b24;
+  --surface-2: #1a222d;
+  --fg: #e9edf4;
+  --muted: #9ba7b6;
+  --faint: #66717f;
+  --line: #212a36;
+  --line-2: #2f3a48;
+  --accent: #7ea7ff;
+  --accent-soft: #16202f;
+  --good: #4fc088;
+  --react: #61dafb;
+  --ts: #4a8fe0;
+  --spring: #7fd13b;
+  --java: #f0a04a;
+  --next: #f3f5f8;
+  --cv-caris: #5b94ff;
+  --cv-vis: #28c0b5;
+  --cv-hrm: #9488ff;
+  color-scheme: dark;
+}
