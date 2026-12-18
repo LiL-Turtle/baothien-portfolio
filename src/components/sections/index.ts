@@ -1,7 +1,6 @@
 export * from './Hero'
 export * from './ProfileCard'
 export * from './Metrics'
-export * from './TechMarquee'
 export * from './Work'
 export * from './Skills'
 export * from './About'

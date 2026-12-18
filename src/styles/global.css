@@ -338,15 +338,6 @@ footer .wrap a:hover { color: var(--accent); }
 /* On very small phones show only the flag so the nav cluster stays roomy */
 @media (max-width: 380px) { .lang-code { display: none; } .lang-btn { padding: 0 9px; } }
 
-/* Tech logo belt (marquee) */
-.marquee-band { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--bg); padding-block: 19px; overflow: hidden; }
-.marquee { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
-.marquee-track { display: flex; width: max-content; align-items: center; animation: marquee 48s linear infinite; }
-.marquee:hover .marquee-track { animation-play-state: paused; }
-.mq-item { display: inline-flex; align-items: center; gap: 9px; margin-right: 40px; white-space: nowrap; font-family: var(--font-mono); font-size: 13px; color: var(--muted); }
-.mq-item svg { width: 20px; height: 20px; flex: 0 0 auto; }
-@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-
 /* Skills: logos light up on hover + cascade in on reveal */
 .chip { transition: transform 0.16s ease, border-color 0.16s, background 0.16s; }
 .chip svg { filter: grayscale(1); opacity: 0.66; transition: filter 0.2s ease, opacity 0.2s ease; }
@@ -390,7 +381,6 @@ footer .wrap a:hover { color: var(--accent); }
   .scroll-progress { transition: none; }
   .skills-grid .chip { opacity: 1; }
   .skills-grid.in .chip { animation: none; }
-  .marquee-track { animation: none; }
   .project::before, .skillcard::before { transition: none; }
   .cmdk-overlay, .cmdk { animation: none; }
   .lang-menu { animation: none; }

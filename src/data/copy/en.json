@@ -4,7 +4,7 @@
     "location": "Ho Chi Minh City, Vietnam",
     "status": "Open to full-stack engineering roles",
     "headline": { "pre": "I build products ", "emph": "end-to-end", "post": ", from UI to API." },
-    "lead": "Hi, I'm **Nguyen Ngoc Bao Thien** — a full-stack engineer at Cyberlogitec shipping accounting and supply-chain software on **Java / Spring Boot** and **React / TypeScript**. I like owning a feature from the database to the last pixel."
+    "lead": "Hi, I'm **Nguyen Ngoc Bao Thien** — a full-stack engineer in **Java / Spring Boot** and **React / TypeScript**, most at home owning a feature from the database to the last pixel. Right now I'm building accounting and supply-chain software at Cyberlogitec, but the craft carries across any domain."
   },
   "metricLabels": [
     "Production changes shipped",
@@ -67,7 +67,7 @@
     "Proactive, self-driven learner"
   ],
   "about": [
-    "I’m a full-stack software engineer based in Ho Chi Minh City. Day to day I ship accounting and supply-chain features at Cyberlogitec — equally at home writing Spring Boot services and MyBatis mappers as I am building React / TypeScript interfaces.",
+    "I’m a full-stack software engineer based in Ho Chi Minh City — equally at home writing Spring Boot services and MyBatis mappers as I am building React / TypeScript interfaces. Right now that’s on accounting and supply-chain platforms at Cyberlogitec, but it’s the engineering I care about, not any one domain.",
     "What I enjoy most is owning the whole slice of a feature: modelling the data, designing the API, and getting the UI right. I’m drawn to the hard, unglamorous parts — legacy migrations, multi-currency accounting logic, multi-tenant security — and to building tooling that makes the whole team faster, like the report-format decoder now used across our dev team.",
     "I aim to grow into a **senior full-stack engineer** who raises a team’s delivery speed and code quality."
   ],

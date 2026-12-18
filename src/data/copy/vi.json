@@ -4,7 +4,7 @@
     "location": "Thành phố Hồ Chí Minh, Việt Nam",
     "status": "Sẵn sàng cho vị trí kỹ sư full-stack",
     "headline": { "pre": "Tôi xây dựng sản phẩm ", "emph": "end-to-end", "post": ", từ UI đến API." },
-    "lead": "Xin chào, tôi là **Nguyen Ngoc Bao Thien** — kỹ sư full-stack tại Cyberlogitec, phát triển phần mềm kế toán và chuỗi cung ứng trên **Java / Spring Boot** và **React / TypeScript**. Tôi thích làm chủ một tính năng từ cơ sở dữ liệu đến từng pixel cuối cùng."
+    "lead": "Xin chào, tôi là **Nguyen Ngoc Bao Thien** — kỹ sư full-stack với **Java / Spring Boot** và **React / TypeScript**, thích nhất là làm chủ một tính năng từ cơ sở dữ liệu đến từng pixel cuối cùng. Hiện tôi đang xây phần mềm kế toán và chuỗi cung ứng tại Cyberlogitec, nhưng kỹ năng này áp dụng được cho mọi lĩnh vực."
   },
   "metricLabels": [
     "Thay đổi đưa lên production",
@@ -67,7 +67,7 @@
     "Chủ động, tự học"
   ],
   "about": [
-    "Tôi là kỹ sư phần mềm full-stack tại TP. Hồ Chí Minh. Hằng ngày tôi phát triển các tính năng kế toán và chuỗi cung ứng tại Cyberlogitec — viết service Spring Boot và mapper MyBatis cũng thạo như khi dựng giao diện React / TypeScript.",
+    "Tôi là kỹ sư phần mềm full-stack tại TP. Hồ Chí Minh — viết service Spring Boot và mapper MyBatis cũng thạo như khi dựng giao diện React / TypeScript. Hiện tại tôi đang làm điều đó trên các nền tảng kế toán và chuỗi cung ứng tại Cyberlogitec, nhưng thứ tôi quan tâm là bản thân việc kỹ thuật, không gắn với riêng lĩnh vực nào.",
     "Điều tôi thích nhất là làm chủ trọn một lát cắt của tính năng: mô hình hóa dữ liệu, thiết kế API và chăm chút giao diện. Tôi bị cuốn vào những phần khó, ít hào nhoáng — migrate hệ cũ, logic kế toán đa tiền tệ, bảo mật multi-tenant — và vào việc xây công cụ giúp cả team nhanh hơn, như bộ giải mã định dạng báo cáo mà cả team dev đang dùng.",
     "Tôi hướng tới trở thành **kỹ sư full-stack senior** biết nâng tốc độ bàn giao và chất lượng code của cả team."
   ],
